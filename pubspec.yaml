@@ -34,6 +34,10 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  intl: ^0.20.2
+  salomon_bottom_bar: ^3.3.2
+  fl_chart: ^1.2.0
 
 dev_dependencies:
   flutter_test:
@@ -73,10 +77,17 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
+  fonts:
+     - family: Tajawal
+       fonts:
+         - asset: assets/fonts/Tajawal-Regular.ttf
+         - asset: assets/fonts/Tajawal-Bold.ttf
+           weight: 700
+         - asset: assets/fonts/Tajawal-Medium.ttf
+           weight: 500
+         - asset: assets/fonts/Tajawal-Light.ttf
+           weight: 300
+
   #       - asset: fonts/Schyler-Italic.ttf
   #         style: italic
   #   - family: Trajan Pro
