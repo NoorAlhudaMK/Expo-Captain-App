@@ -38,6 +38,13 @@ class WalletView extends StatelessWidget {
                 const SizedBox(height: 20),
                 _buildTopStatsRow(colors),
                 const SizedBox(height: 20),
+
+
+
+
+
+
+
                 _buildTransactionList(colors, state),
               ],
             );

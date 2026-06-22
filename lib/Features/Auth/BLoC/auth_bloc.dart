@@ -12,7 +12,7 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
         await Future.delayed(Duration(seconds: 2));
 
         if (event.username == "7777777777" && event.password == "1234") {
-          emit(AuthSuccess("أشرف"));
+          emit(AuthSuccess("محمد علي كلاي"));
         } else {
           emit(AuthFailure("اسم المستخدم أو كلمة المرور غير صحيحة"));
         }
