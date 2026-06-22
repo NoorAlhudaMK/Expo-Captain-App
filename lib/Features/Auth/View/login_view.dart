@@ -78,7 +78,7 @@ class _LoginViewState extends State<LoginView> {
                     ),
                   ),
                   Text(
-                    "نـفتر السوق بـمكانك.. ونجيبلك الأفضل لـبابك",
+                    "منصة التوصيل الذكي للكباتن المحترفين",
                     style: TextStyle(fontSize: 14, color: colors.textSecondary),
                   ),
 
